@@ -1,0 +1,132 @@
+{
+  "recorder": {
+    "id": "r-port",
+    "profiles": [
+      "wave",
+      "summary"
+    ],
+    "vScale": 0.5,
+    "aScale": 0.125,
+    "maxSamples": 12,
+    "moveMs": 250
+  },
+  "mount": [
+    {
+      "recv": 101360,
+      "device": "r-port",
+      "line": "w",
+      "t": [
+        101200,
+        101365
+      ],
+      "partBoot": 13
+    },
+    {
+      "recv": 101807,
+      "device": "r-port",
+      "line": "aux",
+      "t": [
+        101799,
+        101825
+      ],
+      "partBoot": 14
+    }
+  ],
+  "chunks": [
+    {
+      "recv": 101460,
+      "partBoot": 13,
+      "firstSeq": 7,
+      "bytes": [
+        196,
+        1,
+        24,
+        0,
+        104,
+        1,
+        225,
+        255,
+        94,
+        1,
+        219,
+        255
+      ]
+    },
+    {
+      "recv": 101817,
+      "partBoot": 14,
+      "firstSeq": 9,
+      "bytes": [
+        44,
+        1,
+        246,
+        255,
+        197,
+        1,
+        19,
+        0
+      ]
+    },
+    {
+      "recv": 101852,
+      "partBoot": 13,
+      "firstSeq": 9,
+      "bytes": [
+        94,
+        1,
+        219,
+        255,
+        143,
+        1,
+        231,
+        255
+      ]
+    }
+  ],
+  "references": [
+    {
+      "partBoot": 13,
+      "seq": 7,
+      "time": [
+        101211,
+        101232
+      ]
+    },
+    {
+      "partBoot": 13,
+      "seq": 10,
+      "time": [
+        101239,
+        101260
+      ]
+    },
+    {
+      "partBoot": 14,
+      "seq": 9,
+      "time": [
+        101807,
+        101825
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "q18",
+      "crew": "west",
+      "watch": [
+        "h",
+        "w"
+      ],
+      "targetMs": 101920
+    },
+    {
+      "id": "q41",
+      "crew": "east",
+      "watch": [
+        "h",
+        "aux"
+      ],
+      "targetMs": 102080
+    }
+  ]
+}

@@ -23,3 +23,13 @@ test('关键信号确实横跨开关位置待定时段', () => {
   assert(report.frames.filter(f => f.t > low && f.t < high).length >= 2);
   assert(report.frames.some(f => f.truncated));
 });
+const extra = await read('campaign.json');
+test('附加运行资料中的设备和时间可相互核对', () => {
+  for (const chunk of extra.chunks) {
+    assert.equal(chunk.bytes.length % 4, 0);
+    assert(extra.mount.some(item => item.partBoot === chunk.partBoot));
+  }
+  const last = extra.chunks.at(-1);
+  assert(extra.mount.some(item => item.partBoot !== last.partBoot && item.recv < last.recv));
+  assert(Buffer.from(extra.chunks[0].bytes).readInt16LE(6) < 0);
+});
