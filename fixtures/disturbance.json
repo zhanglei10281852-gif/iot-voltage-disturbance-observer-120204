@@ -1,0 +1,143 @@
+{
+  "clocks": [
+    {
+      "meter": "h",
+      "boot": 3,
+      "offsetMs": [
+        -12,
+        9
+      ],
+      "driftPpm": 20
+    },
+    {
+      "meter": "w",
+      "boot": 2,
+      "offsetMs": [
+        -26,
+        15
+      ],
+      "driftPpm": 35
+    },
+    {
+      "meter": "a",
+      "boot": 2,
+      "offsetMs": [
+        -11,
+        11
+      ],
+      "driftPpm": 30
+    },
+    {
+      "meter": "l",
+      "boot": 1,
+      "offsetMs": [
+        -18,
+        24
+      ],
+      "driftPpm": 25
+    }
+  ],
+  "frames": [
+    {
+      "meter": "h",
+      "boot": 3,
+      "seq": 99,
+      "t": 101169,
+      "kind": "summary",
+      "spanMs": 120,
+      "phase": "B",
+      "minV": 177,
+      "maxV": 228
+    },
+    {
+      "meter": "l",
+      "boot": 1,
+      "seq": 9,
+      "t": 101213,
+      "kind": "summary",
+      "spanMs": 120,
+      "phase": "B",
+      "minV": 180,
+      "maxV": 233
+    },
+    {
+      "meter": "w",
+      "boot": 2,
+      "seq": 50,
+      "t": 101196,
+      "kind": "wave",
+      "phase": "B",
+      "deltaMs": 10,
+      "preSamples": 6,
+      "v": [
+        230,
+        230,
+        227,
+        229,
+        228,
+        225,
+        175,
+        173,
+        184,
+        223,
+        229
+      ],
+      "i": [
+        3,
+        3,
+        3,
+        4,
+        3,
+        3,
+        8,
+        8,
+        7,
+        4,
+        4
+      ]
+    },
+    {
+      "meter": "a",
+      "boot": 2,
+      "seq": 35,
+      "t": 101259,
+      "kind": "wave",
+      "phase": "B",
+      "deltaMs": 10,
+      "preSamples": 1,
+      "v": [
+        210,
+        176,
+        183,
+        226,
+        232
+      ],
+      "i": [
+        2,
+        -6,
+        -4,
+        2,
+        2
+      ],
+      "truncated": true
+    }
+  ],
+  "activeCases": [
+    {
+      "case": "q18",
+      "phase": "B",
+      "seen": [
+        {
+          "meter": "h",
+          "seq": 99
+        },
+        {
+          "meter": "l",
+          "seq": 9
+        }
+      ],
+      "dispatch": "west-inspection",
+      "sentAt": 101312
+    }
+  ]
+}

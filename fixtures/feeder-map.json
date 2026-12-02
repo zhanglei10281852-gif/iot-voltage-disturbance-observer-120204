@@ -1,0 +1,125 @@
+{
+  "nodes": [
+    "utility",
+    "feed",
+    "west",
+    "east",
+    "annex"
+  ],
+  "lines": [
+    [
+      "u",
+      "utility",
+      "feed"
+    ],
+    [
+      "w",
+      "feed",
+      "west"
+    ],
+    [
+      "e",
+      "feed",
+      "east"
+    ],
+    [
+      "tie",
+      "west",
+      "annex"
+    ],
+    [
+      "aux",
+      "east",
+      "annex"
+    ]
+  ],
+  "switches": {
+    "tie": {
+      "reported": [
+        "closed",
+        "open"
+      ],
+      "changedWithinMs": [
+        101100,
+        101280
+      ]
+    },
+    "aux": {
+      "reported": [
+        "open",
+        "closed"
+      ],
+      "changedWithinMs": [
+        101100,
+        101280
+      ]
+    }
+  },
+  "meters": [
+    {
+      "id": "h",
+      "line": "u",
+      "modes": [
+        "summary",
+        "wave"
+      ]
+    },
+    {
+      "id": "w",
+      "line": "w",
+      "modes": [
+        "summary",
+        "wave"
+      ]
+    },
+    {
+      "id": "a",
+      "line": "aux",
+      "modes": [
+        "summary",
+        "wave"
+      ]
+    },
+    {
+      "id": "l",
+      "line": "tie",
+      "modes": [
+        "summary"
+      ]
+    }
+  ],
+  "waveWindows": {
+    "parallelRecorders": 2,
+    "locked": [
+      {
+        "meter": "h",
+        "startMs": 101500,
+        "endMs": 102000
+      }
+    ],
+    "minPreMs": 60,
+    "maxSamples": 18
+  },
+  "investigationRules": {
+    "phaseB": {
+      "sagBelowV": 190,
+      "candidateDirectionalBands": [
+        {
+          "sign": "toward-utility",
+          "amps": [
+            -50,
+            -3
+          ]
+        },
+        {
+          "sign": "toward-load",
+          "amps": [
+            3,
+            50
+          ]
+        }
+      ]
+    },
+    "notes": "相位 B 试录在各候选方向上只保证跌落时电流超出死区，死区内不提供判向。只对本地演练有效。"
+  }
+}
