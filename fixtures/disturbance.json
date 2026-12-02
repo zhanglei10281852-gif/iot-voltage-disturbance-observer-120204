@@ -47,7 +47,8 @@
       "spanMs": 120,
       "phase": "B",
       "minV": 177,
-      "maxV": 228
+      "maxV": 228,
+      "receivedAtMs": 101238
     },
     {
       "meter": "l",
@@ -58,7 +59,8 @@
       "spanMs": 120,
       "phase": "B",
       "minV": 180,
-      "maxV": 233
+      "maxV": 233,
+      "receivedAtMs": 101285
     },
     {
       "meter": "w",
@@ -94,7 +96,8 @@
         7,
         4,
         4
-      ]
+      ],
+      "receivedAtMs": 101358
     },
     {
       "meter": "a",
@@ -119,7 +122,8 @@
         2,
         2
       ],
-      "truncated": true
+      "truncated": true,
+      "receivedAtMs": 101420
     }
   ],
   "activeCases": [

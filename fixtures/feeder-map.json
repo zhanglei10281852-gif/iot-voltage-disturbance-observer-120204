@@ -98,7 +98,19 @@
       }
     ],
     "minPreMs": 60,
-    "maxSamples": 18
+    "maxSamples": 18,
+    "available": [
+      {
+        "meter": "w",
+        "startMs": 101500,
+        "endMs": 102140
+      },
+      {
+        "meter": "a",
+        "startMs": 101500,
+        "endMs": 101920
+      }
+    ]
   },
   "investigationRules": {
     "phaseB": {
